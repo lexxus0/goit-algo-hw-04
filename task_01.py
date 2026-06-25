@@ -5,6 +5,6 @@ def total_salary(path):
         for line in file:
             total+=1
             arr = line.split(",")
-            salary_sum += int(arr[1].strip())
+            salary_sum += float(arr[1].strip())
         average_salary = salary_sum / total if total else 0
         return (salary_sum, average_salary)

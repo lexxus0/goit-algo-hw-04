@@ -22,7 +22,7 @@ def get_phone(args, contacts):
 def get_all(contacts):
     if not contacts:
         return "No contacts."
-    return (f"{name}: {phone}" for name, phone in contacts.items())
+    return "\n".join(f"{name}: {phone}" for name, phone in contacts.items())
 
 def main():
     contacts = {}
